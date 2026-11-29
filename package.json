@@ -1,0 +1,28 @@
+{
+  "name": "cli-linkedin",
+  "version": "1.0.0",
+  "description": "CLI sin dependencias para LinkedIn: leer tus páginas, publicar en tu perfil o en una página de empresa y borrar lo que publicaste",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "linkedin": "src/linkedin.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "linkedin",
+    "cli",
+    "oauth",
+    "node"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}

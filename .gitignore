@@ -1,0 +1,17 @@
+# Lo que no se sube nunca: credenciales y resultados de Nix
+node_modules/
+.env
+.env.*
+*.env
+client_secret*.json
+
+# La configuración y las sesiones de la CLI viven en ~/.config/cli-linkedin, pero por si alguien
+# copia un archivo aquí mientras prueba: nunca al repositorio.
+.linkedin/
+config.json
+token.json
+token-org.json
+
+result
+result-*
+.DS_Store
